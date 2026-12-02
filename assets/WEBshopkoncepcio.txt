@@ -1,0 +1,10 @@
+Bejelentkező kép: Rólunk
+Menü: Bejelentkezés, Rólunk, Könyvek, Adminisztrátor, Kosár
+Reszponzív: Kosár és Bejelentkezés = favicon.
+A könyvekre kattintva nyílnak az egyedi oldalak.
+A könyvek oldal: 2x2, alul oldalszámozást, oldalt nyilak. Saját CSS is! 3xHTML
+A könyv egyedi: saját CSS, nyilak, egymásra link.
+Kosár: 3 db tétel, legördülő, CSS rész hol (a menus lehetne a közösben).
+Adminiszrátorri listák: legördülőből. 3xHTML
+
+Rwszponzív: könyvek: 1 oszlop, kép és szöveg!
