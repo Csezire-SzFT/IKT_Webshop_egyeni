@@ -1,0 +1,20 @@
+==================================================
+6. VÉGTELEN TÖRTÉNET
+Szlogen: „Minden utolsó oldal egy új kezdete.”
+==================================================
+
+Rólunk
+
+A Végtelen Történet abból a meggyőződésből született, hogy egy jó könyv sosem ér véget igazán. Amikor becsukjuk az utolsó oldal után, a szereplők velünk maradnak, a mondatai visszhangoznak bennünk, és már keressük a következő történetet, amely ugyanígy magával ragad. Mi ezt a láncot szeretnénk folytatni: minden könyv, amit nálunk találsz, egy újabb szem ebben a végtelen sorban.
+
+Kínálatunkat úgy állítjuk össze, hogy mindig legyen „következő”. Minden könyv mellé ajánlunk legalább három olyan kötetet, amelyet érdemes utána elolvasni, legyen az ugyanattól a szerzőtől, hasonló hangulatú vagy éppen meglepően más, de valamiben rokon. Így az olvasás nálunk nem különálló vásárlások sora, hanem egy saját, folyamatosan bővülő történetfolyam, amelyet te írsz a választásaiddal.
+
+Különösen szeretjük a sorozatokat, a több kötetes sagákat és azokat a világokat, amelyekben el lehet veszni. A fantasy, a sci-fi, a mesék és a nagy családregények polcain hónapokra elegendő olvasnivalót találsz. Személyes „olvasónaplódban” nyomon követheted, hol tartasz egy-egy sorozatban, és értesítést kapsz, ha kedvenc történeted újabb fejezettel folytatódik.
+
+Lépj be hozzánk, és engedd, hogy a történet tovább szövődjön. Nálunk az utolsó oldal sosem a vég, csak a következő kezdete.
+
+--------------------------------------------------
+LOGÓ-PROMPT (ChatGPT-hez)
+--------------------------------------------------
+
+Atmospheric logo for an online bookstore named "Végtelen Történet". An open book seen from the front; from its pages a ribbon of glowing silver text curls upward and loops into an infinity symbol, with a few small stars scattered around it. Midnight blue and silver color palette, flat vector style, elegant slightly gothic serif wordmark below the icon. Dark navy background, no gradients, no extra text. Make sure the text is spelled exactly: "Végtelen Történet".
